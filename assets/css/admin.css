@@ -1,0 +1,50 @@
+.addon-products-container {
+    margin: 2em 0;
+    background: #fff;
+    padding: 1em;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0,0,0,0.04);
+}
+
+#addon-products-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1em 0;
+}
+
+#addon-products-table th, 
+#addon-products-table td {
+    padding: 1em;
+    border: 1px solid #e5e5e5;
+    vertical-align: middle;
+}
+
+#addon-products-table th {
+    background: #f8f9fa;
+    font-weight: 600;
+}
+
+.addon-product-select {
+    width: 100%;
+    max-width: 300px;
+}
+
+.price-column {
+    min-width: 100px;
+    font-weight: bold;
+}
+
+.remove-addon-product {
+    color: #a00;
+}
+
+.remove-addon-product:hover {
+    color: #dc3232;
+}
+
+@media screen and (max-width: 782px) {
+    #addon-products-table th, 
+    #addon-products-table td {
+        padding: 0.5em;
+    }
+}
